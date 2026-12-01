@@ -41,10 +41,10 @@ Designed and developed by **[Marb Dev](https://marb.dev/)**.
 ```bash
 git clone https://github.com/MARBhuyan/claude-duo.git
 cd claude-duo
-./install.sh
+bash install.sh
 ```
 
-The installer builds the app, checks it, installs it to `~/Applications/ClaudeDuo.app` and keeps your previous version until the new one is confirmed working. To update, pull the latest code and run `./install.sh` again (or double-click **Install Update.command**).
+The installer builds the app, checks it, installs it to `~/Applications/ClaudeDuo.app` and keeps your previous version until the new one is confirmed working. To update, pull the latest code and run `bash install.sh` again.
 
 Claude Duo is built and ad-hoc signed on your own Mac, so no notarized download is needed.
 
@@ -59,8 +59,8 @@ macOS may ask for Keychain access (to read your saved Claude login) and, for som
 ## Build and test
 
 ```bash
-./build.sh     # builds build/ClaudeDuo.app
-./test.sh      # runs the automated test suites with temporary test data
+bash build.sh   # builds build/ClaudeDuo.app
+bash test.sh    # runs the automated test suites with temporary test data
 ```
 
 Set `DUO_SIGNING_IDENTITY` to sign with your own developer certificate instead of ad-hoc signing.
@@ -76,8 +76,8 @@ See [PRIVACY.md](PRIVACY.md) for details and [SECURITY.md](SECURITY.md) to repor
 ## Uninstall
 
 ```bash
-./uninstall.sh          # removes the app, keeps your data
-./uninstall.sh --purge  # also removes saved accounts and settings
+bash uninstall.sh          # removes the app, keeps your data
+bash uninstall.sh --purge  # also removes saved accounts and settings
 ```
 
 ## Good to know

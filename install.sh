@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 [[ "$(uname)" == Darwin ]] || { echo 'Claude Duo requires macOS.' >&2; exit 1; }
-./build.sh
+bash ./build.sh
 LEGACY_APP="$HOME/Applications/ClaudeSwitcher.app"
 APP="$HOME/Applications/ClaudeDuo.app"
 DATA="$HOME/Library/Application Support/ClaudeDuo"
